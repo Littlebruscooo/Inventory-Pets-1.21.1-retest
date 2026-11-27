@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "GSG",
+    "SCS",
+    "GDG"
+  ],
+  "key": {
+    "G": { "item": "minecraft:gold_nugget" },
+    "S": { "item": "minecraft:gunpowder" },
+    "C": { "item": "minecraft:tnt" },
+    "D": { "item": "minecraft:diamond" }
+  },
+  "result": {
+    "id": "pocketpets:creeper_pet",
+    "count": 1
+  }
+}

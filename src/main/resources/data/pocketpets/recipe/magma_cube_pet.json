@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "GSG",
+    "SCS",
+    "GDG"
+  ],
+  "key": {
+    "G": { "item": "minecraft:gold_nugget" },
+    "S": { "item": "minecraft:magma_cream" },
+    "C": { "item": "minecraft:slime_ball" },
+    "D": { "item": "minecraft:diamond" }
+  },
+  "result": {
+    "id": "pocketpets:magma_cube_pet",
+    "count": 1
+  }
+}
