@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "pocketpets",
+  "version": "${version}",
+  "name": "Pocket Pets",
+  "description": "Adds collectible mob pets that grant active and passive abilities.",
+  "authors": ["Littlebruscooo"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": [ "com.example.pocketpets.PocketPetsMod" ] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.1", "java": ">=21", "fabric-api": "*" }
+}
